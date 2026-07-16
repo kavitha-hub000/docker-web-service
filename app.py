@@ -5,8 +5,8 @@ app = Flask(__name__)
 @app.route("/")
 def home():
   return jsonify({
-    "message":"Web service is running successfully",
-    "status":"success"
+    "message":"Web service is running successfully right now",
+    "status":"successfully"
   })
 
 @app.route("/health")
